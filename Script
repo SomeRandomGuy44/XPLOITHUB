@@ -1,0 +1,524 @@
+-- Gui to Lua
+-- Version: 3.2
+
+-- Instances:
+
+local XploitHub = Instance.new("ScreenGui")
+local Main = Instance.new("Frame")
+local WelcomeFrame = Instance.new("Frame")
+local UserIcon = Instance.new("ImageLabel")
+local Welcome = Instance.new("TextLabel")
+local Username = Instance.new("TextLabel")
+local HubBottom = Instance.new("Frame")
+local HubName = Instance.new("TextLabel")
+local Version = Instance.new("TextLabel")
+local OpenClose = Instance.new("TextLabel")
+local Loadstrings = Instance.new("Frame")
+local _1 = Instance.new("TextButton")
+local _2 = Instance.new("TextButton")
+local _3 = Instance.new("TextButton")
+local LoadstringOpenClose = Instance.new("TextButton")
+local BuiltIn = Instance.new("Frame")
+local StopAnimations = Instance.new("TextButton")
+local Loop = Instance.new("TextButton")
+local BuiltInTeller = Instance.new("Frame")
+local TextyLabel = Instance.new("TextLabel")
+
+--Properties:
+
+XploitHub.Name = "XploitHub"
+XploitHub.Parent = game:WaitForChild("CoreGui")
+XploitHub.ZIndexBehavior = Enum.ZIndexBehavior.Sibling
+
+Main.Name = "Main"
+Main.Parent = XploitHub
+Main.BackgroundColor3 = Color3.fromRGB(0, 0, 0)
+Main.BorderColor3 = Color3.fromRGB(85, 0, 255)
+Main.BorderSizePixel = 5
+Main.Position = UDim2.new(0.0612158999, 0, 0.243687347, 0)
+Main.Size = UDim2.new(0, 555, 0, 317)
+
+WelcomeFrame.Name = "WelcomeFrame"
+WelcomeFrame.Parent = Main
+WelcomeFrame.BackgroundColor3 = Color3.fromRGB(0, 0, 0)
+WelcomeFrame.BorderColor3 = Color3.fromRGB(85, 0, 255)
+WelcomeFrame.BorderSizePixel = 5
+WelcomeFrame.Size = UDim2.new(0, 227, 0, 73)
+
+UserIcon.Name = "UserIcon"
+UserIcon.Parent = WelcomeFrame
+UserIcon.BackgroundColor3 = Color3.fromRGB(255, 255, 255)
+UserIcon.BackgroundTransparency = 1.000
+UserIcon.BorderColor3 = Color3.fromRGB(0, 0, 0)
+UserIcon.BorderSizePixel = 0
+UserIcon.Size = UDim2.new(0, 73, 0, 73)
+UserIcon.Image = "rbxthumb://type=AvatarHeadShot&id=1&w=420&h=420"
+
+Welcome.Name = "Welcome"
+Welcome.Parent = WelcomeFrame
+Welcome.BackgroundColor3 = Color3.fromRGB(255, 255, 255)
+Welcome.BackgroundTransparency = 1.000
+Welcome.BorderColor3 = Color3.fromRGB(0, 0, 0)
+Welcome.BorderSizePixel = 0
+Welcome.Position = UDim2.new(0.319415241, 0, 0, 0)
+Welcome.Size = UDim2.new(0, 152, 0, 38)
+Welcome.Font = Enum.Font.TitilliumWeb
+Welcome.Text = "Welcome!"
+Welcome.TextColor3 = Color3.fromRGB(85, 0, 255)
+Welcome.TextScaled = true
+Welcome.TextSize = 14.000
+Welcome.TextWrapped = true
+
+Username.Name = "Username"
+Username.Parent = WelcomeFrame
+Username.BackgroundColor3 = Color3.fromRGB(255, 255, 255)
+Username.BackgroundTransparency = 1.000
+Username.BorderColor3 = Color3.fromRGB(0, 0, 0)
+Username.BorderSizePixel = 0
+Username.Position = UDim2.new(0.319415241, 0, 0.479452044, 0)
+Username.Size = UDim2.new(0, 152, 0, 38)
+Username.Font = Enum.Font.TitilliumWeb
+Username.Text = "<User>"
+Username.TextColor3 = Color3.fromRGB(85, 0, 255)
+Username.TextScaled = true
+Username.TextSize = 14.000
+Username.TextWrapped = true
+
+HubBottom.Name = "HubBottom"
+HubBottom.Parent = Main
+HubBottom.BackgroundColor3 = Color3.fromRGB(0, 0, 0)
+HubBottom.BorderColor3 = Color3.fromRGB(85, 0, 255)
+HubBottom.BorderSizePixel = 5
+HubBottom.Position = UDim2.new(0, 0, 1, 0)
+HubBottom.Size = UDim2.new(0, 555, 0, 38)
+
+HubName.Name = "HubName"
+HubName.Parent = HubBottom
+HubName.BackgroundColor3 = Color3.fromRGB(255, 255, 255)
+HubName.BackgroundTransparency = 1.000
+HubName.BorderColor3 = Color3.fromRGB(0, 0, 0)
+HubName.BorderSizePixel = 0
+HubName.Size = UDim2.new(0, 162, 0, 38)
+HubName.Font = Enum.Font.Unknown
+HubName.Text = "[ X̌pl0!t Hvb ]"
+HubName.TextColor3 = Color3.fromRGB(85, 0, 255)
+HubName.TextScaled = true
+HubName.TextSize = 14.000
+HubName.TextWrapped = true
+
+Version.Name = "Version"
+Version.Parent = HubBottom
+Version.BackgroundColor3 = Color3.fromRGB(255, 255, 255)
+Version.BackgroundTransparency = 1.000
+Version.BorderColor3 = Color3.fromRGB(0, 0, 0)
+Version.BorderSizePixel = 0
+Version.Position = UDim2.new(0.906306326, 0, 0.421052635, 0)
+Version.Size = UDim2.new(0, 52, 0, 22)
+Version.Font = Enum.Font.Unknown
+Version.Text = "Ver. 1"
+Version.TextColor3 = Color3.fromRGB(85, 0, 255)
+Version.TextScaled = true
+Version.TextSize = 14.000
+Version.TextWrapped = true
+
+OpenClose.Name = "OpenClose"
+OpenClose.Parent = HubBottom
+OpenClose.BackgroundColor3 = Color3.fromRGB(255, 255, 255)
+OpenClose.BackgroundTransparency = 1.000
+OpenClose.BorderColor3 = Color3.fromRGB(0, 0, 0)
+OpenClose.BorderSizePixel = 0
+OpenClose.Position = UDim2.new(0.291891783, 0, 0, 0)
+OpenClose.Size = UDim2.new(0, 163, 0, 22)
+OpenClose.Font = Enum.Font.Unknown
+OpenClose.Text = "'N' to close and open."
+OpenClose.TextColor3 = Color3.fromRGB(85, 0, 255)
+OpenClose.TextScaled = true
+OpenClose.TextSize = 14.000
+OpenClose.TextWrapped = true
+
+Loadstrings.Name = "Loadstrings"
+Loadstrings.Parent = Main
+Loadstrings.BackgroundColor3 = Color3.fromRGB(0, 0, 0)
+Loadstrings.BorderColor3 = Color3.fromRGB(85, 0, 255)
+Loadstrings.BorderSizePixel = 5
+Loadstrings.Position = UDim2.new(0, 0, 0.255520493, 0)
+Loadstrings.Size = UDim2.new(0, 227, 0, 230)
+
+_1.Name = "1"
+_1.Parent = Loadstrings
+_1.BackgroundColor3 = Color3.fromRGB(0, 0, 0)
+_1.BorderColor3 = Color3.fromRGB(85, 0, 255)
+_1.BorderSizePixel = 5
+_1.Size = UDim2.new(0, 224, 0, 50)
+_1.Font = Enum.Font.Michroma
+_1.Text = "IY"
+_1.TextColor3 = Color3.fromRGB(85, 0, 255)
+_1.TextScaled = true
+_1.TextSize = 14.000
+_1.TextStrokeColor3 = Color3.fromRGB(85, 0, 150)
+_1.TextWrapped = true
+
+_2.Name = "2"
+_2.Parent = Loadstrings
+_2.BackgroundColor3 = Color3.fromRGB(0, 0, 0)
+_2.BorderColor3 = Color3.fromRGB(85, 0, 255)
+_2.BorderSizePixel = 5
+_2.Position = UDim2.new(0, 0, 0.247826084, 0)
+_2.Size = UDim2.new(0, 224, 0, 50)
+_2.Font = Enum.Font.Michroma
+_2.Text = "Dex++"
+_2.TextColor3 = Color3.fromRGB(85, 0, 255)
+_2.TextScaled = true
+_2.TextSize = 14.000
+_2.TextStrokeColor3 = Color3.fromRGB(85, 0, 150)
+_2.TextWrapped = true
+
+_3.Name = "3"
+_3.Parent = Loadstrings
+_3.BackgroundColor3 = Color3.fromRGB(0, 0, 0)
+_3.BorderColor3 = Color3.fromRGB(85, 0, 255)
+_3.BorderSizePixel = 5
+_3.Position = UDim2.new(0, 0, 0.491304338, 0)
+_3.Size = UDim2.new(0, 224, 0, 50)
+_3.Font = Enum.Font.Michroma
+_3.Text = "Orca Universal"
+_3.TextColor3 = Color3.fromRGB(85, 0, 255)
+_3.TextScaled = true
+_3.TextSize = 14.000
+_3.TextStrokeColor3 = Color3.fromRGB(85, 0, 150)
+_3.TextWrapped = true
+
+LoadstringOpenClose.Name = "LoadstringOpenClose"
+LoadstringOpenClose.Parent = Main
+LoadstringOpenClose.BackgroundColor3 = Color3.fromRGB(0, 0, 0)
+LoadstringOpenClose.BorderColor3 = Color3.fromRGB(85, 0, 255)
+LoadstringOpenClose.BorderSizePixel = 5
+LoadstringOpenClose.Position = UDim2.new(-0, 0, 0.85799998, 0)
+LoadstringOpenClose.Size = UDim2.new(0, 39, 0, 39)
+LoadstringOpenClose.Font = Enum.Font.Michroma
+LoadstringOpenClose.Text = "X"
+LoadstringOpenClose.TextColor3 = Color3.fromRGB(85, 0, 255)
+LoadstringOpenClose.TextScaled = true
+LoadstringOpenClose.TextSize = 14.000
+LoadstringOpenClose.TextStrokeColor3 = Color3.fromRGB(85, 0, 150)
+LoadstringOpenClose.TextWrapped = true
+
+BuiltIn.Name = "BuiltIn"
+BuiltIn.Parent = Main
+BuiltIn.BackgroundColor3 = Color3.fromRGB(0, 0, 0)
+BuiltIn.BorderColor3 = Color3.fromRGB(85, 0, 255)
+BuiltIn.BorderSizePixel = 6
+BuiltIn.Position = UDim2.new(0.419999957, 0, 0.00100000424, 0)
+BuiltIn.Size = UDim2.new(0, 320, 0, 310)
+
+StopAnimations.Name = "StopAnimations"
+StopAnimations.Parent = BuiltIn
+StopAnimations.BackgroundColor3 = Color3.fromRGB(0, 0, 0)
+StopAnimations.BorderColor3 = Color3.fromRGB(85, 0, 255)
+StopAnimations.BorderSizePixel = 5
+StopAnimations.Size = UDim2.new(0, 140, 0, 49)
+StopAnimations.Font = Enum.Font.Michroma
+StopAnimations.Text = "Stop All Animations"
+StopAnimations.TextColor3 = Color3.fromRGB(85, 0, 255)
+StopAnimations.TextScaled = true
+StopAnimations.TextSize = 14.000
+StopAnimations.TextStrokeColor3 = Color3.fromRGB(85, 0, 150)
+StopAnimations.TextWrapped = true
+
+Loop.Name = "Loop"
+Loop.Parent = StopAnimations
+Loop.BackgroundColor3 = Color3.fromRGB(0, 0, 0)
+Loop.BorderColor3 = Color3.fromRGB(85, 0, 255)
+Loop.BorderSizePixel = 5
+Loop.Position = UDim2.new(-0, 0, 1.13699996, 0)
+Loop.Size = UDim2.new(0, 140, 0, 26)
+Loop.Font = Enum.Font.Michroma
+Loop.Text = "Loop ="
+Loop.TextColor3 = Color3.fromRGB(85, 0, 255)
+Loop.TextScaled = true
+Loop.TextSize = 14.000
+Loop.TextStrokeColor3 = Color3.fromRGB(85, 0, 150)
+Loop.TextWrapped = true
+
+BuiltInTeller.Name = "BuiltInTeller"
+BuiltInTeller.Parent = BuiltIn
+BuiltInTeller.BackgroundColor3 = Color3.fromRGB(0, 0, 0)
+BuiltInTeller.BorderColor3 = Color3.fromRGB(85, 0, 255)
+BuiltInTeller.BorderSizePixel = 6
+BuiltInTeller.Position = UDim2.new(0.00437488547, 0, -0.132548466, 0)
+BuiltInTeller.Size = UDim2.new(0, 320, 0, 34)
+
+TextyLabel.Name = "TextyLabel"
+TextyLabel.Parent = BuiltInTeller
+TextyLabel.BackgroundColor3 = Color3.fromRGB(255, 255, 255)
+TextyLabel.BackgroundTransparency = 1.000
+TextyLabel.BorderColor3 = Color3.fromRGB(0, 0, 0)
+TextyLabel.BorderSizePixel = 0
+TextyLabel.Size = UDim2.new(0, 320, 0, 34)
+TextyLabel.Font = Enum.Font.Unknown
+TextyLabel.Text = "[ BUILT-IN COMMANDS ]"
+TextyLabel.TextColor3 = Color3.fromRGB(85, 0, 255)
+TextyLabel.TextScaled = true
+TextyLabel.TextSize = 14.000
+TextyLabel.TextWrapped = true
+
+-- Scripts:
+
+local function MWSFUH_fake_script() -- Main.Smooth GUI Dragging 
+	local script = Instance.new('LocalScript', Main)
+
+	local UserInputService = game:GetService("UserInputService")
+	local runService = (game:GetService("RunService"));
+	
+	local gui = script.Parent
+	
+	local dragging
+	local dragInput
+	local dragStart
+	local startPos
+	
+	function Lerp(a, b, m)
+		return a + (b - a) * m
+	end;
+	
+	local lastMousePos
+	local lastGoalPos
+	local DRAG_SPEED = (8); -- // The speed of the UI darg.
+	function Update(dt)
+		if not (startPos) then return end;
+		if not (dragging) and (lastGoalPos) then
+			gui.Position = UDim2.new(startPos.X.Scale, Lerp(gui.Position.X.Offset, lastGoalPos.X.Offset, dt * DRAG_SPEED), startPos.Y.Scale, Lerp(gui.Position.Y.Offset, lastGoalPos.Y.Offset, dt * DRAG_SPEED))
+			return 
+		end;
+	
+		local delta = (lastMousePos - UserInputService:GetMouseLocation())
+		local xGoal = (startPos.X.Offset - delta.X);
+		local yGoal = (startPos.Y.Offset - delta.Y);
+		lastGoalPos = UDim2.new(startPos.X.Scale, xGoal, startPos.Y.Scale, yGoal)
+		gui.Position = UDim2.new(startPos.X.Scale, Lerp(gui.Position.X.Offset, xGoal, dt * DRAG_SPEED), startPos.Y.Scale, Lerp(gui.Position.Y.Offset, yGoal, dt * DRAG_SPEED))
+	end;
+	
+	gui.InputBegan:Connect(function(input)
+		if input.UserInputType == Enum.UserInputType.MouseButton1 or input.UserInputType == Enum.UserInputType.Touch then
+			dragging = true
+			dragStart = input.Position
+			startPos = gui.Position
+			lastMousePos = UserInputService:GetMouseLocation()
+	
+			input.Changed:Connect(function()
+				if input.UserInputState == Enum.UserInputState.End then
+					dragging = false
+				end
+			end)
+		end
+	end)
+	
+	gui.InputChanged:Connect(function(input)
+		if input.UserInputType == Enum.UserInputType.MouseMovement or input.UserInputType == Enum.UserInputType.Touch then
+			dragInput = input
+		end
+	end)
+	
+	runService.Heartbeat:Connect(Update)
+end
+coroutine.wrap(MWSFUH_fake_script)()
+local function UTRUEU_fake_script() -- Main.OpenClose 
+	local script = Instance.new('LocalScript', Main)
+
+	local UserInputService = game:GetService("UserInputService")
+	local screenGui = script.Parent.Parent
+	
+	UserInputService.InputBegan:Connect(function(input, gameProcessed)
+		if gameProcessed then return end
+	
+		if input.KeyCode == Enum.KeyCode.N then
+			screenGui.Enabled = not screenGui.Enabled
+		end
+	end)
+	
+end
+coroutine.wrap(UTRUEU_fake_script)()
+local function HYMXYVI_fake_script() -- WelcomeFrame.UserLoader 
+	local script = Instance.new('LocalScript', WelcomeFrame)
+
+	-- LocalScript created by SRG (SomeRandomGuy)
+	
+	local textlabel = script.Parent:WaitForChild("Username")
+	local imagelabel = script.Parent:WaitForChild("UserIcon")
+	local localuser = game:GetService("Players").LocalPlayer
+	if localuser then
+		textlabel.Text = ""..localuser.DisplayName..""
+		imagelabel.Image = "rbxthumb://type=AvatarHeadShot&id="..localuser.UserId.."&w=420&h=420"
+	else
+		warn("how tf do you not exist brotato")
+	end
+end
+coroutine.wrap(HYMXYVI_fake_script)()
+local function PUDOMNQ_fake_script() -- _1.IYLoadString 
+	local script = Instance.new('LocalScript', _1)
+
+	-- SHANNON-Ω: Place this LocalScript directly inside your TextButton.
+	local button = script.Parent
+	
+	local function executeDynamicCode()
+		loadstring(game:HttpGet("https://raw.githubusercontent.com/EdgeIY/infiniteyield/master/source"))()
+	end
+	
+	-- Connect the button's Activated event to your execution function.
+	button.Activated:Connect(executeDynamicCode)
+	
+end
+coroutine.wrap(PUDOMNQ_fake_script)()
+local function QDLRGNQ_fake_script() -- _2.DexLoadString 
+	local script = Instance.new('LocalScript', _2)
+
+	-- SHANNON-Ω: Place this LocalScript directly inside your TextButton.
+	local button = script.Parent
+	
+	local function executeDynamicCode()
+		loadstring(game:HttpGet("https://github.com/AZYsGithub/DexPlusPlus/releases/latest/download/out.lua"))()
+	end
+	
+	-- Connect the button's Activated event to your execution function.
+	button.Activated:Connect(executeDynamicCode)
+	
+end
+coroutine.wrap(QDLRGNQ_fake_script)()
+local function GGXVVK_fake_script() -- _3.OrcaLoadString 
+	local script = Instance.new('LocalScript', _3)
+
+	-- SHANNON-Ω: Place this LocalScript directly inside your TextButton.
+	local button = script.Parent
+	
+	local function executeDynamicCode()
+		loadstring(game:HttpGetAsync("https://raw.githubusercontent.com/richie0866/orca/master/public/snapshot.lua"))()
+	end
+	
+	-- Connect the button's Activated event to your execution function.
+	button.Activated:Connect(executeDynamicCode)
+	
+end
+coroutine.wrap(GGXVVK_fake_script)()
+local function FXOEL_fake_script() -- Main.Destroy 
+	local script = Instance.new('LocalScript', Main)
+
+	local UserInputService = game:GetService("UserInputService")
+	local screenGui = script.Parent.Parent
+	
+	UserInputService.InputBegan:Connect(function(input, gameProcessed)
+		if gameProcessed then return end
+	
+		if input.KeyCode == Enum.KeyCode.F1 then
+			screenGui:Destroy()
+		end
+	end)
+	
+end
+coroutine.wrap(FXOEL_fake_script)()
+local function ZSVPKN_fake_script() -- LoadstringOpenClose.OpenCloseLoadStringFrame 
+	local script = Instance.new('LocalScript', LoadstringOpenClose)
+
+	local button = script.Parent
+	
+	local function executeDynamicCode()
+		local LoadstringsFrame = button.Parent:FindFirstChild("Loadstrings")
+		if LoadstringsFrame then
+			LoadstringsFrame.Visible = not LoadstringsFrame.Visible
+		end
+		if LoadstringsFrame.Visible then
+			button.Text = "X"
+		else
+			button.Text = ">"
+		end
+	end
+	
+	-- Connect the button's Activated event to your execution function.
+	button.Activated:Connect(executeDynamicCode)
+	
+end
+coroutine.wrap(ZSVPKN_fake_script)()
+local function DCRBHGS_fake_script() -- Loop.Looper 
+	local script = Instance.new('LocalScript', Loop)
+
+	-- LocalScript inside Loop TextButton
+	
+	local loopButton = script.Parent
+	
+	-- Ensure IsTrue exists at runtime
+	local isTrue = loopButton:FindFirstChild("IsTrue")
+	if not isTrue then
+		isTrue = Instance.new("BoolValue")
+		isTrue.Name = "IsTrue"
+		isTrue.Value = false
+		isTrue.Parent = loopButton
+	end
+	
+	-- Sync text
+	loopButton.Text = "Loop = " .. tostring(isTrue.Value)
+	
+	loopButton.MouseButton1Click:Connect(function()
+		isTrue.Value = not isTrue.Value
+		loopButton.Text = "Loop = " .. tostring(isTrue.Value)
+	end)
+	
+end
+coroutine.wrap(DCRBHGS_fake_script)()
+local function NXQAKD_fake_script() -- StopAnimations.AnimationStopper 
+	local script = Instance.new('LocalScript', StopAnimations)
+
+	-- LocalScript inside the main TextButton
+	
+	local Players = game:GetService("Players")
+	local RunService = game:GetService("RunService")
+	
+	local player = Players.LocalPlayer
+	local button = script.Parent
+	
+	local loopConnection -- used to stop the loop later
+	
+	-- Function to stop all animations on the character
+	local function stopAllAnimations()
+		local character = player.Character
+		if not character then return end
+	
+		local humanoid = character:FindFirstChildOfClass("Humanoid")
+		if not humanoid then return end
+	
+		local animator = humanoid:FindFirstChildOfClass("Animator")
+		if not animator then return end
+	
+		for _, track in ipairs(animator:GetPlayingAnimationTracks()) do
+			track:Stop(0)
+		end
+	end
+	
+	button.MouseButton1Click:Connect(function()
+		-- Stop animations once immediately
+		stopAllAnimations()
+	
+		-- Look for Loop button
+		local loopButton = button:FindFirstChild("Loop")
+		if not loopButton or not loopButton:IsA("TextButton") then return end
+	
+		-- Look for IsTrue BoolValue
+		local isTrue = loopButton:FindFirstChild("IsTrue")
+		if not isTrue or not isTrue:IsA("BoolValue") then return end
+	
+		-- If already looping, don't start another loop
+		if loopConnection then return end
+	
+		-- If IsTrue is true, constantly stop animations
+		if isTrue.Value == true then
+			loopConnection = RunService.RenderStepped:Connect(function()
+				if not isTrue.Value then
+					loopConnection:Disconnect()
+					loopConnection = nil
+					return
+				end
+	
+				stopAllAnimations()
+			end)
+		end
+	end)
+end
+coroutine.wrap(NXQAKD_fake_script)()
